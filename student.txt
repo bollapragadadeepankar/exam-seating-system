@@ -1,0 +1,15 @@
+Kiran,101,Computer Science
+Priya,102,Mathematics
+Arjun,103,Mathematics
+Ravi,104,Physics
+Sneha,105,Computer Science
+Mohan,106,Chemistry
+Kavya,107,Mathematics
+Vikram,108,Physics
+Anita,109,Chemistry
+Abhinav,110,Computer Science
+Sita,111,Computer Science
+Amit,112,Mathematics
+Neha,113,Physics
+Deepankar,114,Computer Science
+Rohit,115,Chemistry
