@@ -1,0 +1,100 @@
+Aarav,1001,Computer Science
+Vivaan,1002,Mathematics
+Aditya,1003,Physics
+Vihaan,1004,Chemistry
+Arjun,1005,Electronics
+Sai,1006,Mechanical
+Reyansh,1007,Computer Science
+Ayaan,1008,Mathematics
+Krishna,1009,Physics
+Ishaan,1010,Chemistry
+Shaurya,1011,Electronics
+Atharv,1012,Mechanical
+Advik,1013,Computer Science
+Pranav,1014,Mathematics
+Rudra,1015,Physics
+Kabir,1016,Chemistry
+Ananya,1017,Electronics
+Diya,1018,Mechanical
+Aadhya,1019,Computer Science
+Sara,1020,Mathematics
+Pari,1021,Physics
+Anika,1022,Chemistry
+Navya,1023,Electronics
+Myra,1024,Mechanical
+Siya,1025,Computer Science
+Ira,1026,Mathematics
+Riya,1027,Physics
+Meera,1028,Chemistry
+Kavya,1029,Electronics
+Saanvi,1030,Mechanical
+Priya,1031,Computer Science
+Sneha,1032,Mathematics
+Kiran,1033,Physics
+Rohit,1034,Chemistry
+Amit,1035,Electronics
+Neha,1036,Mechanical
+Vikram,1037,Computer Science
+Anita,1038,Mathematics
+Mohan,1039,Physics
+Sita,1040,Chemistry
+Abhinav,1041,Electronics
+Deepankar,1042,Mechanical
+Ravi,1043,Computer Science
+Priyansh,1044,Mathematics
+Nisha,1045,Physics
+Tanvi,1046,Chemistry
+Yash,1047,Electronics
+Harsh,1048,Mechanical
+Pooja,1049,Computer Science
+Nandini,1050,Mathematics
+Aarav2,1051,Physics
+Vivaan2,1052,Chemistry
+Aditya2,1053,Electronics
+Vihaan2,1054,Mechanical
+Arjun2,1055,Computer Science
+Sai2,1056,Mathematics
+Reyansh2,1057,Physics
+Ayaan2,1058,Chemistry
+Krishna2,1059,Electronics
+Ishaan2,1060,Mechanical
+Shaurya2,1061,Computer Science
+Atharv2,1062,Mathematics
+Advik2,1063,Physics
+Pranav2,1064,Chemistry
+Rudra2,1065,Electronics
+Kabir2,1066,Mechanical
+Ananya2,1067,Computer Science
+Diya2,1068,Mathematics
+Aadhya2,1069,Physics
+Sara2,1070,Chemistry
+Pari2,1071,Electronics
+Anika2,1072,Mechanical
+Navya2,1073,Computer Science
+Myra2,1074,Mathematics
+Siya2,1075,Physics
+Ira2,1076,Chemistry
+Riya2,1077,Electronics
+Meera2,1078,Mechanical
+Kavya2,1079,Computer Science
+Saanvi2,1080,Mathematics
+Priya2,1081,Physics
+Sneha2,1082,Chemistry
+Kiran2,1083,Electronics
+Rohit2,1084,Mechanical
+Amit2,1085,Computer Science
+Neha2,1086,Mathematics
+Vikram2,1087,Physics
+Anita2,1088,Chemistry
+Mohan2,1089,Electronics
+Sita2,1090,Mechanical
+Abhinav2,1091,Computer Science
+Deepankar2,1092,Mathematics
+Ravi2,1093,Physics
+Priyansh2,1094,Chemistry
+Nisha2,1095,Electronics
+Tanvi2,1096,Mechanical
+Yash2,1097,Computer Science
+Harsh2,1098,Mathematics
+Pooja2,1099,Physics
+Nandini2,1100,Chemistry
